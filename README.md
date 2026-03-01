@@ -1,5 +1,9 @@
 # City Simulator
 
+> **Built with Claudina App - From Mobile to Live!**
+>
+> This entire project was created using the Claudina mobile app, demonstrating how you can build and deploy full 3D applications directly from your phone.
+
 A 3D city simulator built with React, Three.js, and TypeScript. Features procedurally generated buildings, animated traffic with collision avoidance, trees, and dynamic lighting.
 
 ![City Simulator](https://img.shields.io/badge/3D-City%20Simulator-blue)
