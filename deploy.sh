@@ -4,7 +4,7 @@
 set -e
 
 PROJECT_NAME="city-simulator"
-DEPLOY_TARGET_DIR="$HOME/dev/tiveor.github.io"
+DEPLOY_TARGET_DIR="$HOME/dev/tiveor/tiveor.github.io"
 
 echo "Building $PROJECT_NAME..."
 npm run build
